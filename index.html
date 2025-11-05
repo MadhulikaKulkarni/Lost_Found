@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lost & Found Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Hero / Registration -->
+  <section id="register-section" class="card">
+    <h2>Register Yourself</h2>
+    <input type="text" id="reg-name" placeholder="Your Name" required>
+    <select id="reg-year">
+      <option value="">Select Year</option>
+      <option value="1">1</option>
+      <option value="2">2</option>
+      <option value="3">3</option>
+      <option value="4">4</option>
+    </select>
+    <select id="reg-branch">
+      <option value="">Select Branch</option>
+      <option>ENTC</option>
+      <option>EE</option>
+      <option>MECH</option>
+      <option>IT</option>
+      <option>CS</option>
+      <option>AIDS</option>
+      <option>AIML</option>
+      <option>ECE</option>
+    </select>
+    <button id="register-btn">Register</button>
+    <p id="reg-msg"></p>
+  </section>
+
+  <!-- Lost & Found Section -->
+  <section id="lostfound-section" class="card" style="display:none;">
+    <h2>Lost & Found Items</h2>
+    <p id="welcome-msg"></p>
+
+    <form id="report-form">
+      <label>Type:</label>
+      <select name="type" required>
+        <option value="">-- Select --</option>
+        <option value="lost">Lost</option>
+        <option value="found">Found</option>
+      </select>
+
+      <label>Item Category:</label>
+      <select name="category" required>
+        <option value="">-- Select Category --</option>
+        <option>Electronics</option>
+        <option>Books</option>
+        <option>Accessories</option>
+        <option>ID Cards</option>
+        <option>Other</option>
+      </select>
+
+      <label>Item Name:</label>
+      <input type="text" name="item_name" placeholder="e.g. Wallet, Phone" required>
+
+      <label>Description:</label>
+      <textarea name="description" placeholder="Describe your item..." required></textarea>
+
+      <label>Location:</label>
+      <input type="text" name="location" placeholder="Library, Parking, Cafeteria..." required>
+
+      <label>Contact (Email):</label>
+      <input type="email" name="contact" placeholder="your@email.com" required>
+
+      <label>Upload Image:</label>
+      <input type="file" name="image" accept="image/*" required>
+
+      <button type="submit">Submit Report</button>
+    </form>
+    <p id="report-msg"></p>
+
+    <h3>All Items</h3>
+    <input type="text" id="search" placeholder="🔍 Search items...">
+    <div id="itemsContainer" class="items"></div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
